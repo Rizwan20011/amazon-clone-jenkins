@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Amazon Clone | Online Shopping</title>
+
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+<header class="header">
+
+    <h1 class="logo">amazon<span>.in</span></h1>
+
+    <div class="search-box">
+        <input
+            type="text"
+            id="search"
+            placeholder="Search products..."
+        >
+        <button onclick="searchProducts()">Search</button>
+    </div>
+
+    <div class="cart">
+        🛒 Cart: <span id="cart-count">0</span>
+        <button onclick="showCart()">View Cart</button>
+    </div>
+
+</header>
+
+<nav class="navbar">
+    <a href="#">All</a>
+    <a href="#products">Mobiles</a>
+    <a href="#products">Electronics</a>
+    <a href="#products">Fashion</a>
+    <a href="#products">Home & Kitchen</a>
+</nav>
+
+<section class="hero">
+    <h2>Welcome to Amazon Clone</h2>
+    <p>Discover amazing products at great prices!</p>
+    <button onclick="scrollToProducts()">Shop Now</button>
+</section>
+
+<main class="container" id="products">
+
+    <h2>Today's Best Deals</h2>
+
+    <div id="product-list" class="products"></div>
+
+</main>
+
+<section class="cart-section" id="cart-section">
+
+    <h2>Your Shopping Cart</h2>
+
+    <div id="cart-items"></div>
+
+    <h3 id="cart-total">Total: ₹0</h3>
+
+</section>
+
+<footer>
+    <p>Amazon Clone | Powered by Jenkins CI/CD</p>
+</footer>
+
+<script src="assets/js/script.js"></script>
+
+</body>
+</html>
